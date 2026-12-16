@@ -33,6 +33,7 @@ Porter ist ein Dateimanager mit zwei Spalten für macOS 27. Links ein Ordner, re
 - Eine schmale Schublade gleitet am rechten Bildschirmrand herein und zeigt die neuesten Dateien aus Downloads, vom Schreibtisch und aus dem Ordner für Bildschirmfotos. Jede Datei hat ein Vorschaubild, ihren Ordner und ihr Alter, etwa „vor 5 Min.“. Was gerade dazukommt, steht sofort oben.
 - Eine Datei in eine andere App ziehen, zum Beispiel in eine Mail, kopiert sie, das Original bleibt liegen. Doppelklick öffnet, die Leertaste zeigt die Vorschau, mit Rechtsklick springst du in Porter oder im Finder hin.
 - Oben gibt es ein Suchfeld, auf Wunsch auch mit „Auch im Inhalt“.
+- Statt der Liste gehen auch Kacheln mit großer Vorschau: Bilder und PDFs als Bild, Textdateien mit ihren ersten Zeilen, gespeicherte Links mit Seite und Adresse, Farblisten als Farbfelder. Ein Filter zeigt nur Bilder, Dokumente, Links oder Videos. Links werden nur angezeigt, nicht aus dem Netz geladen.
 - Öffnen per Kürzel deiner Wahl, über einen Griff am Bildschirmrand, „Gehe zu“ oder das Menüleisten-Symbol. Welche Ordner die Schublade zeigt, stellst du in den Einstellungen ein. Porter merkt sich nur diese Ordner, keine Liste deiner Dateien.
 - Kürzel und Griff sind ab Werk aus.
 
