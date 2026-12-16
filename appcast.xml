@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Porter</title>
         <item>
-            <title>1.4.0</title>
-            <pubDate>Wed, 16 Dec 2026 13:28:54 +0100</pubDate>
+            <title>1.5.0</title>
+            <pubDate>Wed, 16 Dec 2026 14:27:48 +0100</pubDate>
             <link>https://github.com/miwixyz/Porter-Updates</link>
-            <sparkle:version>83</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:version>84</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<meta charset="utf-8"><h3>Neu</h3><p>• <b>Auch im Inhalt suchen.</b> Neben dem Suchfeld (command-F) sitzt ein Schalter mit Lupe auf Blatt. Ist er an, findet Porter Dateien auch über ihren Text, etwa einen Scan namens „Scan_0412.pdf“, in dem „Mietvertrag“ steht. Das gilt für PDFs, Office- und Textdateien, soweit Spotlight sie kennt, und für alle drei Suchbereiche (Ordner, Unterordner, Alle Laufwerke). Treffer, die nur über den Inhalt gefunden wurden, tragen hinter dem Namen dasselbe Zeichen. Der Schalter gilt für alle Tabs, wird gemerkt und ist ab Werk aus. Text in Bildern (etwa Screenshots) findet Spotlight nicht.</p>]]></description>
-            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.4.0/Porter-v1.4.0-macOS.zip" length="7185237" type="application/octet-stream" sparkle:edSignature="TyTKYybSzdGYpnKxYoZDXbVZjlSf0Lqj5mb47p/lyE101FsDYjeLYXjd8cAH5hnDY5pczg8O2kl/+W785vrtDA=="></enclosure>
+            <description><![CDATA[<meta charset="utf-8"><h3>Neu</h3><p>• <b>Schublade „Zuletzt gespeichert“.</b> Eine schmale Leiste gleitet am rechten Bildschirmrand herein und zeigt die neuesten Dateien aus Downloads, Schreibtisch und dem Ordner für Bildschirmfotos, mit Vorschaubild, Ordner und Alter („vor 5 Min.“). Neue Dateien erscheinen sofort oben. Eine Datei in eine andere App ziehen kopiert sie, das Original bleibt liegen. Doppelklick öffnet, die Leertaste zeigt die Vorschau, Rechtsklick bietet „In Porter zeigen“ und „Im Finder zeigen“. Oben gibt es ein Suchfeld mit dem Schalter „Auch im Inhalt“. Öffnen über einen frei wählbaren Kurzbefehl, einen Griff am rechten Rand des Hauptbildschirms (Größe wählbar, senkrecht verschiebbar), „Gehe zu“ → „Zuletzt gespeichert …“ oder das Menüleisten-Symbol. Kurzbefehl und Griff sind ab Werk aus, die Ordner lassen sich in den Einstellungen ändern. Porter merkt sich nur die Ordner, keine Liste der Dateien.</p>]]></description>
+            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.5.0/Porter-v1.5.0-macOS.zip" length="7261109" type="application/octet-stream" sparkle:edSignature="ORfJn0BhxDZh0FUHw40gT/7J1HUbWMTmCRBop1EhCSKeitPsvS7kSMjaM2LPPdZvEl51ji9529DWZU3utbZ/DA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bQphynOR/37msbLJuHsdwEZlGd2aSfrbPPo4PklhiHzdoI1/gH+hJDnUf7AW4Rbih5yIt2WpzsHHiPV0wLtzAg==
-length: 1809
+edSignature: OPicIXXWLeEmEyWUQooC7wwHOI8Y710G5jZhkvaF8wGakL9/yyNUisU4XOSH8mhsVugU1ZfYG5zjsztUfa4MDg==
+length: 2144
 -->
