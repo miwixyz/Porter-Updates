@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Porter</title>
         <item>
-            <title>1.7.0</title>
-            <pubDate>Wed, 16 Dec 2026 17:44:09 +0100</pubDate>
+            <title>1.8.0</title>
+            <pubDate>Thu, 17 Dec 2026 00:10:31 +0100</pubDate>
             <link>https://github.com/miwixyz/Porter-Updates</link>
-            <sparkle:version>87</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:version>88</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<meta charset="utf-8"><h3>Neu</h3><p>• <b>Warnzeichen für unfertige Dateien in der Liste.</b> Ein abgeschnittenes oder beschädigtes ZIP- oder 7z-Archiv bekommt hinter dem Namen ein oranges Warndreieck („Archiv unvollständig oder beschädigt – lässt sich nicht entpacken“). Bisher sah man das erst beim Entpacken: Ein nur halb heruntergeladenes Archiv trägt schon den fertigen Namen und eine plausible Größe. Dateien, die der Browser noch herunterlädt (`.crdownload`, `.download`, `.part`), bekommen ein Download-Zeichen. Porter liest dafür nur das Inhaltsverzeichnis des Archivs im Hintergrund, entpackt nichts und lädt keine Cloud-Dateien herunter, die noch nicht auf dem Mac liegen. Archive mit Passwort gelten nicht als beschädigt. RAR-Archive prüft Porter erst beim Entpacken.</p>]]></description>
-            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.7.0/Porter-v1.7.0-macOS.zip" length="7303269" type="application/octet-stream" sparkle:edSignature="HxKWhWFp08iZvhWC8ZJ76ccmN1xU5U7jhz6bkURE6y1AuTSX9AvTPLoaairtJ0zDMHTF/8K2SYn5oeOnGoRIAw=="></enclosure>
+            <description><![CDATA[<meta charset="utf-8"><h3>Neu</h3><p>• <b>Neu aus Vorlage.</b> Rechtsklick ins Leere oder Ablage → „Neu aus Vorlage“ legt eine Kopie einer eigenen Vorlage im Ordner der aktiven Spalte an, zum Beispiel ein leeres Word-, Excel- oder Pages-Dokument, eine Notiz oder eine Tabelle. Den Namen wählst du vorher; eine vorhandene Datei wird nie überschrieben, belegte Namen bekommen eine Zahl. Vorlagen sind einfach Dateien im Ordner „Porter/Vorlagen“ in iCloud Drive und stehen damit auf beiden Macs bereit. „Vorlagen-Ordner öffnen …“ legt ihn beim ersten Mal mit zwei Beispielen an (Notiz, Tabelle). Neue Vorlagen erscheinen sofort im Menü. Rückgängig legt die neue Datei in den Papierkorb.</p>]]></description>
+            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.8.0/Porter-v1.8.0-macOS.zip" length="7311997" type="application/octet-stream" sparkle:edSignature="kTJCS0guxCirCuEdp7r6B2A/iH+k6PMjXNnyaKHvExOuLJq+1q0YFMPLbG7kvk2o+fQZroeUy09wAu8sS+Y5AQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: p9cJLyrjyETfuqTQ1iOK+qY1bOut92rTGqthJ3FhYWSAIErb2BV21Btcfaa65jxvPgnhvpirkJXiH6CcODgkBg==
-length: 1973
+edSignature: VlUn3JM8en3HD0aq35STIMLMO6tze9IfaNf1u7fb2Uk/w3egCoZH/O47dzMnDDlPeI35TbNsC9tHESTfjAPLDw==
+length: 1880
 -->
