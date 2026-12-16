@@ -64,6 +64,7 @@ Porter ist ein Dateimanager mit zwei Spalten für macOS 27. Links ein Ordner, re
 ### Kleinkram, der im Alltag zählt
 - Der Rechtsklick kann, was man vom Finder kennt: Öffnen mit, Teilen, Dienste, Pfad kopieren, Terminal hier öffnen, Informationen.
 - „Neue Datei“ (option-command-N) legt eine leere Datei im Ordner an und überschreibt nie eine vorhandene. „Zwischenablage als Datei sichern“ macht aus kopiertem Text eine .txt und aus einem kopierten Bild ein PNG.
+- „Neu aus Vorlage“ kopiert eine eigene Vorlage in den Ordner, etwa ein leeres Word- oder Pages-Dokument. Vorlagen sind einfach Dateien im Ordner „Porter/Vorlagen“ in iCloud Drive, so stehen sie auf beiden Macs bereit. Neue Vorlagen tauchen sofort im Menü auf.
 - Ein Symbol in der Menüleiste führt zu Favoriten und Laufwerken. Wer es nicht mag, schaltet es ab.
 - Auf Wunsch spielt Porter einen kurzen Ton, wenn ein Kopieren oder Verschieben fertig ist. Bei einem Fehler bleibt es still.
 - Auf Wunsch übernimmt Porter „Im Finder zeigen“: Klickst du in Safari, Mail oder einer anderen App darauf, öffnet sich Porter mit der markierten Datei. Ganz ersetzen lässt sich der Finder nicht. Schreibtisch, Dock und Ordner, die andere Apps öffnen, bleiben bei ihm, das gibt macOS so vor. Ausschalten im Porter-Menü holt den Finder zurück.
