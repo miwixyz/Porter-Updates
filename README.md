@@ -19,6 +19,7 @@ Porter ist ein Dateimanager mit zwei Spalten für macOS 27. Links ein Ordner, re
 
 ### Suchen und entpacken
 - command-F öffnet die Suche. Beim Tippen bleiben nur die Dateien stehen, deren Name passt. Im Menü daneben stellst du ein, wie weit Porter sucht: nur im Ordner, im ganzen Ordnerbaum oder auf allen Laufwerken. Die beiden weiten Suchen laufen über Spotlight, die Treffer stehen nach Ordner sortiert untereinander. Laufwerke ohne Spotlight-Index tauchen dabei nicht auf, und frisch angelegte Dateien findet Spotlight erst nach einer Weile.
+- Der Schalter neben dem Suchfeld nimmt den Inhalt dazu. Dann findet Porter auch „Scan_0412.pdf“, wenn darin „Mietvertrag“ steht. Das klappt bei PDFs, Office- und Textdateien, die Spotlight kennt. Text in Bildern, etwa in Screenshots, findet Spotlight nicht. Treffer, die nur über den Inhalt kommen, tragen ein kleines Zeichen hinter dem Namen.
 - Doppelklick auf ein ZIP-, 7z- oder RAR-Archiv, und Porter packt es selbst aus. Ein Finder-Fenster geht dabei nicht auf. Der Inhalt liegt danach neben dem Archiv und ist markiert, auch Archive mit Passwort klappen. Das nötige 7-Zip bringt Porter mit, installieren musst du nichts.
 
 ### Schnellsprung
