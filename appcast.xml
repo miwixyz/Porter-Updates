@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Porter</title>
         <item>
-            <title>1.5.0</title>
-            <pubDate>Wed, 16 Dec 2026 14:27:48 +0100</pubDate>
+            <title>1.6.0</title>
+            <pubDate>Wed, 16 Dec 2026 15:16:39 +0100</pubDate>
             <link>https://github.com/miwixyz/Porter-Updates</link>
-            <sparkle:version>84</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:version>85</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<meta charset="utf-8"><h3>Neu</h3><p>• <b>Schublade „Zuletzt gespeichert“.</b> Eine schmale Leiste gleitet am rechten Bildschirmrand herein und zeigt die neuesten Dateien aus Downloads, Schreibtisch und dem Ordner für Bildschirmfotos, mit Vorschaubild, Ordner und Alter („vor 5 Min.“). Neue Dateien erscheinen sofort oben. Eine Datei in eine andere App ziehen kopiert sie, das Original bleibt liegen. Doppelklick öffnet, die Leertaste zeigt die Vorschau, Rechtsklick bietet „In Porter zeigen“ und „Im Finder zeigen“. Oben gibt es ein Suchfeld mit dem Schalter „Auch im Inhalt“. Öffnen über einen frei wählbaren Kurzbefehl, einen Griff am rechten Rand des Hauptbildschirms (Größe wählbar, senkrecht verschiebbar), „Gehe zu“ → „Zuletzt gespeichert …“ oder das Menüleisten-Symbol. Kurzbefehl und Griff sind ab Werk aus, die Ordner lassen sich in den Einstellungen ändern. Porter merkt sich nur die Ordner, keine Liste der Dateien.</p>]]></description>
-            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.5.0/Porter-v1.5.0-macOS.zip" length="7261109" type="application/octet-stream" sparkle:edSignature="ORfJn0BhxDZh0FUHw40gT/7J1HUbWMTmCRBop1EhCSKeitPsvS7kSMjaM2LPPdZvEl51ji9529DWZU3utbZ/DA=="></enclosure>
+            <description><![CDATA[<meta charset="utf-8"><h3>Neu</h3><p>• <b>Schublade mit Kacheln und Filter.</b> Oben rechts in der Schublade lässt sich zwischen Liste und Kacheln wechseln. Kacheln zeigen große Vorschauen: Bilder und PDFs als Bild, Textdateien mit ihren ersten Zeilen, Link-Dateien (.webloc, .url) mit Seite und Adresse statt Dateisymbol, Farblisten (.clr) als Farbfelder. Darunter filtern „Alle“, „Bilder“, „Dokumente“, „Links“ und „Videos“ nach Art. Porter merkt sich Ansicht und Filter. Links werden nur angezeigt, nicht aus dem Netz geladen.</p>]]></description>
+            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.6.0/Porter-v1.6.0-macOS.zip" length="7291605" type="application/octet-stream" sparkle:edSignature="ysXw2k3T0JAASLCKCu1lYer+Pq/YNyoKAMC0IxDr3UnmyJA3wpsyM++/C/cWWMc1Rs9RPQ5PUNFq+4h+L7c+BA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OPicIXXWLeEmEyWUQooC7wwHOI8Y710G5jZhkvaF8wGakL9/yyNUisU4XOSH8mhsVugU1ZfYG5zjsztUfa4MDg==
-length: 2144
+edSignature: Q1HLJ77a6hreRj6hdo6zanjB3f/1+Q2Bjab4tU/IrVtfk6EB9oas8h3lJL+TeXU6At7wWwyvPc1T+jSi7pP4Dg==
+length: 1726
 -->
