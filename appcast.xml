@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Porter</title>
         <item>
-            <title>1.6.0</title>
-            <pubDate>Wed, 16 Dec 2026 15:16:39 +0100</pubDate>
+            <title>1.6.1</title>
+            <pubDate>Wed, 16 Dec 2026 17:28:47 +0100</pubDate>
             <link>https://github.com/miwixyz/Porter-Updates</link>
-            <sparkle:version>85</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:version>86</sparkle:version>
+            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<meta charset="utf-8"><h3>Neu</h3><p>• <b>Schublade mit Kacheln und Filter.</b> Oben rechts in der Schublade lässt sich zwischen Liste und Kacheln wechseln. Kacheln zeigen große Vorschauen: Bilder und PDFs als Bild, Textdateien mit ihren ersten Zeilen, Link-Dateien (.webloc, .url) mit Seite und Adresse statt Dateisymbol, Farblisten (.clr) als Farbfelder. Darunter filtern „Alle“, „Bilder“, „Dokumente“, „Links“ und „Videos“ nach Art. Porter merkt sich Ansicht und Filter. Links werden nur angezeigt, nicht aus dem Netz geladen.</p>]]></description>
-            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.6.0/Porter-v1.6.0-macOS.zip" length="7291605" type="application/octet-stream" sparkle:edSignature="ysXw2k3T0JAASLCKCu1lYer+Pq/YNyoKAMC0IxDr3UnmyJA3wpsyM++/C/cWWMc1Rs9RPQ5PUNFq+4h+L7c+BA=="></enclosure>
+            <description><![CDATA[<meta charset="utf-8"><h3>Behoben</h3><p>• <b>Unvollständige Archive fragen nicht mehr nach einem Passwort.</b> War ein ZIP nur zum Teil heruntergeladen oder beschädigt, verlangte Porter beim Entpacken ein Passwort und meldete danach immer „Das Passwort stimmt nicht“, obwohl das Archiv gar keins hatte. Jetzt sagt Porter, dass das Archiv beschädigt ist, und entpackt nichts. Archive mit echtem Passwort fragen weiter danach.</p>]]></description>
+            <enclosure url="https://github.com/miwixyz/Porter-Updates/releases/download/v1.6.1/Porter-v1.6.1-macOS.zip" length="7291607" type="application/octet-stream" sparkle:edSignature="MI2Wvv5N3bITV8tfYebjajBfl2pwtvTwpzx4BSQUEtdKw0QX5c8vFINBK2J8bn7308Ubgpgvi/4SO/BnNAdmAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Q1HLJ77a6hreRj6hdo6zanjB3f/1+Q2Bjab4tU/IrVtfk6EB9oas8h3lJL+TeXU6At7wWwyvPc1T+jSi7pP4Dg==
-length: 1726
+edSignature: CN6Lf+bNYdibWQMwHzLuAYeddyKhupRvOqTT8o1v9a2o1Ufo9EV68JLdFxqF0+aW8C74Dy3teI6PyfgqHYaOBg==
+length: 1607
 -->
